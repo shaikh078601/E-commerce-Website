@@ -1,0 +1,83 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About web</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <script src="script.js"></script>
+   <div class="sidebar" id="sidebar"></div>
+     <section  id="header">
+      <div>
+         <ul id="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="signup.html">Sign Up</a></li>
+            <li><a class="active" href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+         </ul>
+      </div>
+     </section>
+    <section id="prodetails" class="section-p2">
+      <div class="single-pro-image">
+         <img src="image/product/f1.jpg" width="100%" id="MainImg" alt="">
+      <div class="small-img-group">
+         <div class="small-img-col">
+            <img src="image/product/f1.jpg" width="100%" class="small-img" alt="">
+         </div>
+         <div class="small-img-col">
+            <img src="image/product/f2.jpg" width="100%" class="small-img" alt="">
+         </div>
+         <div class="small-img-col">
+            <img src="image/product/f6 (1).jpg" width="100%" class="small-img" alt="">
+         </div>
+      </div>
+    </section>
+     <section class="single-pro-details">
+      <h6>Home/T-Shirt</h6>
+      <h4>Cartoon Style T-Shirt</h4>
+      <h2>$250</h2>
+      <select>
+         <option>Select Size</option>
+         <option>Small</option>
+         <option>Medium</option>
+         <option>Large</option>
+         <option>Extra Large</option>
+      </select>
+      
+      <h4>Product Details</h4>
+      <span> Cartoon Style T-Shirt, perfect for anyone who loves bold, expressive fashion. Featuring colorful graphics with thick outlines and playful characters, this tee captures the spirit of your favorite cartoons in a modern, streetwear-ready design. Made from soft, breathable fabric, it offers all-day comfort whether you're out with friends or lounging at home. The high-quality print ensures the design stays sharp and eye-catching wash after wash. Available in multiple sizes and fits, this unisex t-shirt is ideal for cartoon lovers of all ages who want to add a pop of personality to their wardrobe.</span>
+     </section>
+     <script>
+      var MainImg = document.getElementById("MainImg");
+  var smallimg = document.getElementsByClassName("small-img");
+   smalling[0].onclick = function(){
+        MainImg.src = smalling[0].src;
+        }
+       smalling[1].onclick = function(){
+        MainImg.src = smalling[1].src;
+        }
+        smalling[2].onclick = function(){
+        MainImg.src = smalling[2].src;
+        }
+        smalling[3].onclick = function(){
+        MainImg.src = smalling[3].src;
+        }
+     </script>
+      <script>
+    const mainImg = document.getElementById('MainImg');
+    const smallImgs = document.querySelectorAll('.small-img');
+
+    smallImgs.forEach(img => {
+      img.addEventListener('click', () => {
+        mainImg.src = img.src;
+      });
+    });
+  </script> 
+
+</body>
+ </html>
